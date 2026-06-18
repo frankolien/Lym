@@ -1,0 +1,14 @@
+[package]
+name = "lym-data"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Market data providers: synthetic, CSV, and OANDA/Binance adapters."
+
+[dependencies]
+lym-core.workspace = true
+async-trait.workspace = true
+chrono.workspace = true
+serde.workspace = true
+rand.workspace = true
+reqwest.workspace = true

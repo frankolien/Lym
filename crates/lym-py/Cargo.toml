@@ -1,0 +1,19 @@
+[package]
+name = "lym-py"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "PyO3 bindings exposing the Lym Rust core to Python."
+
+[lib]
+name = "lym_native"
+crate-type = ["cdylib"]
+
+[dependencies]
+lym-core.workspace = true
+lym-strategy.workspace = true
+lym-execution.workspace = true
+lym-backtest.workspace = true
+lym-data.workspace = true
+serde_json.workspace = true
+pyo3 = { version = "0.22", features = ["extension-module", "abi3-py39"] }

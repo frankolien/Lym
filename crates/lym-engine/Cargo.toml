@@ -1,0 +1,15 @@
+[package]
+name = "lym-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Live/paper trading orchestrator wiring data, strategy, broker, and risk."
+
+[dependencies]
+lym-core.workspace = true
+lym-strategy.workspace = true
+lym-execution.workspace = true
+lym-data.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+async-trait.workspace = true

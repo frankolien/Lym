@@ -1,0 +1,16 @@
+[build-system]
+requires = ["maturin>=1.5,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "lym-native"
+description = "Native Rust core for the Lym trading agent."
+requires-python = ">=3.9"
+classifiers = ["Programming Language :: Rust"]
+dynamic = ["version"]
+
+[tool.maturin]
+# Build just this crate from inside the workspace.
+manifest-path = "Cargo.toml"
+module-name = "lym_native"
+features = ["pyo3/extension-module"]

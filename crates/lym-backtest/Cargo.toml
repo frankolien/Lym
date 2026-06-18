@@ -1,0 +1,12 @@
+[package]
+name = "lym-backtest"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Event-driven backtest engine and performance metrics."
+
+[dependencies]
+lym-core.workspace = true
+lym-strategy.workspace = true
+lym-execution.workspace = true
+serde.workspace = true

@@ -1,0 +1,29 @@
+# Lym configuration. The CLI flags override these defaults.
+
+[account]
+initial_cash = 100_000.0
+base_currency = "USD"
+
+[execution]
+commission_bps = 1.0      # 0.01% per trade notional
+slippage_bps = 2.0        # 0.02% adverse slippage on fills
+
+[risk]
+max_position_weight = 1.0 # max fraction of equity in a single position
+max_drawdown = 0.25       # kill-switch: halt trading past 25% drawdown
+
+[strategy.ma_crossover]
+fast = 20
+slow = 50
+long_only = false
+
+# Markets the engine knows how to abstract over.
+[[instruments]]
+symbol = "EUR_USD"
+asset_class = "fx"
+provider = "oanda"
+
+[[instruments]]
+symbol = "BTCUSDT"
+asset_class = "crypto"
+provider = "binance"

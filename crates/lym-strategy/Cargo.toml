@@ -1,0 +1,10 @@
+[package]
+name = "lym-strategy"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Strategy trait, technical indicators, and example strategies."
+
+[dependencies]
+lym-core.workspace = true
+serde.workspace = true

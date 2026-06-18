@@ -1,0 +1,24 @@
+[package]
+name = "lym-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Lym command-line interface: backtest, paper-trade, and data tools."
+
+[[bin]]
+name = "lym"
+path = "src/main.rs"
+
+[dependencies]
+lym-core.workspace = true
+lym-data.workspace = true
+lym-strategy.workspace = true
+lym-execution.workspace = true
+lym-backtest.workspace = true
+lym-engine.workspace = true
+clap.workspace = true
+tokio.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+serde_json.workspace = true

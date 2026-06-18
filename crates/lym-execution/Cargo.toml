@@ -1,0 +1,12 @@
+[package]
+name = "lym-execution"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Broker abstraction, fill modelling, and a paper broker."
+
+[dependencies]
+lym-core.workspace = true
+async-trait.workspace = true
+chrono.workspace = true
+serde.workspace = true

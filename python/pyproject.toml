@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lym"
+version = "0.1.0"
+description = "Python research layer for the Lym trading agent: quant signals + Claude reasoning."
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.40",
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "pydantic>=2.6",
+]
+
+[project.optional-dependencies]
+# The Rust core, built separately via `cd crates/lym-py && maturin develop`.
+native = ["lym-native"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["lym*"]
